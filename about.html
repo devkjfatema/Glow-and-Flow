@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | Glow & Flow Exterior</title>
+  <meta name="description" content="Learn about Glow & Flow Exterior — locally operated, quality driven, customer focused exterior services." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo-link"><img src="images/logo.png" alt="Glow & Flow Exterior logo" class="logo" /></a>
+      <nav class="nav-desktop">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link active">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="led-lighting.html" class="nav-link">LED Lighting</a>
+        <a href="pressure-washing.html" class="nav-link">Pressure Washing</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+      </nav>
+      <a href="tel:+1234567890" class="btn-call-desktop">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call Now
+      </a>
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu" onclick="document.getElementById('mobile-nav').classList.toggle('open'); this.classList.toggle('is-open');">
+        <span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span>
+      </button>
+    </div>
+    <nav class="nav-mobile" id="mobile-nav">
+      <a href="index.html" class="nav-link-mobile">Home</a>
+      <a href="about.html" class="nav-link-mobile active">About</a>
+      <a href="services.html" class="nav-link-mobile">Services</a>
+      <a href="led-lighting.html" class="nav-link-mobile">LED Lighting</a>
+      <a href="pressure-washing.html" class="nav-link-mobile">Pressure Washing</a>
+      <a href="contact.html" class="nav-link-mobile">Contact Us</a>
+      <a href="tel:+1234567890" class="btn-call-mobile">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call Now
+      </a>
+    </nav>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <img src="images/hero-lights.jpg" alt="Glow & Flow project" class="page-hero-bg" style="opacity: 0.2;" />
+    <div class="container">
+      <h1 class="page-hero-title">About Us</h1>
+      <p class="page-hero-subtitle">Locally operated. Quality driven. Customer focused.</p>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <section class="content-section">
+    <div class="container" style="max-width: 48rem;">
+      <h2 class="content-title">Who We Are</h2>
+      <p class="content-text">We are a locally operated exterior services business specializing in Permanent LED Lighting and professional power washing. We take pride in helping homeowners and businesses improve the look, value, and cleanliness of their properties year-round.</p>
+      <p class="content-text">With permanent LED lighting, we offer a modern, hassle-free solution that gives you full control of your home or storefront lighting with millions of color options, custom scenes, and reliable performance in every season. Whether it's for holidays, events, or everyday curb appeal, we make sure every install is clean, precise, and built to last.</p>
+      <p class="content-text">On the power washing side, we focus on restoring surfaces safely and effectively — from siding and driveways to patios, decks, and commercial properties. Our goal is always the same: deliver high-quality results that make your property stand out.</p>
+      <p class="content-text-bold">Customer satisfaction is our top priority, and we're committed to making sure every client is happy with the final result.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="images/logo.png" alt="Glow & Flow Exterior" class="footer-logo" loading="lazy" />
+        <p class="footer-desc">Permanent LED lighting and professional power washing services for homes and businesses.</p>
+      </div>
+      <div>
+        <h3 class="footer-heading">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="led-lighting.html">LED Lighting</a></li>
+          <li><a href="pressure-washing.html">Pressure Washing</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-heading">Contact</h3>
+        <p class="footer-desc">Locally operated exterior services.<br><a href="tel:+1234567890" class="footer-link-hover">Call us today</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 Glow &amp; Flow Exterior. All rights reserved.</p></div>
+  </footer>
+
+</body>
+</html>
